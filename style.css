@@ -44,4 +44,26 @@ footer{
     background-color: #183C63;
     height: 4em;
     text-align: center;
+
+
+/* adicionar o tema escuro no css */
+/* TEMA ESCURO */
+.tema-escuro {
+    background-color: #0f172a;
 }
+
+.tema-escuro main {
+    background-color: #0f172a;
+    color: white;
+}
+
+.tema-escuro article {
+    background-color: #1e293b;
+    color: white;
+}
+
+.btn-tema-escuro {
+    padding: 8px 12px;
+    cursor: pointer;
+}
+
