@@ -67,3 +67,6 @@ footer{
     cursor: pointer;
 }
 
+html {
+    scroll-behavior: smooth;
+}

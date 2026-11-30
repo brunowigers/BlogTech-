@@ -1,4 +1,4 @@
-const botoes = document.querySelectorAll("button");
+const botoes = document.querySelectorAll(" article button");
 
 botoes.forEach(function (botão) {
     let curtiu = false;
@@ -13,4 +13,4 @@ botoes.forEach(function (botão) {
             curtiu = false;
         }
     }
-})
+});
